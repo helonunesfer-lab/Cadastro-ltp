@@ -23,6 +23,7 @@ function validarcadastro( dados) {
         throw new CadastroError(erros);
     }
     return true;
+    
 }
 function processarCadastro(dados) {
     try {
@@ -42,21 +43,16 @@ function processarCadastro(dados) {
             sucesso: false,
             erros: ["Erro inesperado"]
         };
-    }
-}
+    }}
 console.log(processarCadastro({
     nome: "Heloísa Nunes",
     email: "HeloNunes@email.com",
     senha: "01052010",
     idade: 30
-}
-)
-);
+}));
 console.log(processarCadastro({
     nome: "he",
     email: "email-invalido",
     senha: "067",
     idade: 17
-}
-)
-);
+}));
